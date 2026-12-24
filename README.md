@@ -22,8 +22,11 @@ To transform complex data into actionable insights and help organizations make b
 
 
 🤝 Connect With Me 
+
 LinkedIn: Linkedin.com/in/abdulwahab-space 
+
 GitHub: github.com/mrbilal1470258-png
+
 Email: abdulwahab.space@gmail.com 
 
 <!--
